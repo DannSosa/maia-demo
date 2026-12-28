@@ -1,0 +1,11 @@
+{
+  "id": "./", "name": "MAIA", "short_name": "MAIA", "lang": "es-MX", "start_url": "./", "scope": "./", "display": "standalone",
+  "description": "Tu portafolio, tus metas y las noticias del mercado, explicados con palabras sencillas.",
+  "background_color": "#fdfbfc", "theme_color": "#fdeef4", "categories": ["finance", "education"],
+  "icons": [
+    { "src": "./icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [{ "name": "Mis metas", "url": "./#metas" }, { "name": "Noticias", "url": "./#noticias" }]
+}

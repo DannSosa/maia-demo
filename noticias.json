@@ -1,0 +1,892 @@
+{
+ "indicadores": [
+  {
+   "clave": "fix",
+   "nombre": "Dólar FIX",
+   "unidad": "pesos",
+   "termino": "fix",
+   "valor": 19.9152,
+   "fecha": "2026-12-28"
+  },
+  {
+   "clave": "euro",
+   "nombre": "Euro",
+   "unidad": "pesos",
+   "termino": null,
+   "valor": 21.2237,
+   "fecha": "2026-12-24"
+  },
+  {
+   "clave": "tasa_objetivo",
+   "nombre": "Tasa objetivo",
+   "unidad": "pct",
+   "termino": "tasa_objetivo",
+   "valor": 6.25,
+   "fecha": "2026-12-28"
+  },
+  {
+   "clave": "tiie28",
+   "nombre": "TIIE a 28 días",
+   "unidad": "pct",
+   "termino": "tiie",
+   "valor": 6.5348,
+   "fecha": "2026-12-28"
+  },
+  {
+   "clave": "cetes28",
+   "nombre": "CETES a 28 días",
+   "unidad": "pct",
+   "termino": "cetes",
+   "valor": 6.35,
+   "fecha": "2026-12-24"
+  },
+  {
+   "clave": "udi",
+   "nombre": "UDI",
+   "unidad": "pesos",
+   "termino": "udi",
+   "valor": 9.005926,
+   "fecha": "2026-12-28"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Banxico",
+   "nivel": 1,
+   "exito": "2026-12-28T18:00:46.043619Z",
+   "fallo": false
+  },
+  {
+   "nombre": "GBM, podcast",
+   "nivel": 3,
+   "exito": "2026-12-28T18:00:46.043619Z",
+   "fallo": false
+  },
+  {
+   "nombre": "Reserva Federal",
+   "nivel": 1,
+   "exito": "2026-12-28T18:00:46.043619Z",
+   "fallo": false
+  },
+  {
+   "nombre": "Banco Central Europeo",
+   "nivel": 1,
+   "exito": "2026-12-28T18:00:46.043619Z",
+   "fallo": false
+  },
+  {
+   "nombre": "Expansión",
+   "nivel": 2,
+   "exito": "2026-12-28T18:00:46.043619Z",
+   "fallo": false
+  },
+  {
+   "nombre": "El Financiero",
+   "nivel": 2,
+   "exito": "2026-12-28T18:00:46.043619Z",
+   "fallo": false
+  }
+ ],
+ "agenda": {
+  "verificado": "2026-12-28",
+  "explicacion": "Las tasas de Banxico y de la Reserva Federal suelen mover las acciones, los CETES y el tipo de cambio. Las fechas pueden cambiar.",
+  "fuentes": [
+   {
+    "nombre": "calendario 2027 de Banxico",
+    "enlace": "https://www.banxico.org.mx/politica-monetaria/d/%7B3B4BDA5B-E7E8-E414-2066-DA0CB3F7C36F%7D.pdf"
+   },
+   {
+    "nombre": "calendario de la Reserva Federal",
+    "enlace": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   }
+  ],
+  "eventos": [
+   {
+    "fecha": "2027-01-07",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-01-27",
+    "titulo": "Decisión de tasas",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-02-11",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-02-25",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-03-03",
+    "titulo": "Informe trimestral",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-03-17",
+    "titulo": "Decisión de tasas, con proyecciones",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-03-18",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-04-01",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-04-28",
+    "titulo": "Decisión de tasas",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-05-06",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-05-20",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-05-26",
+    "titulo": "Informe trimestral",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-06-09",
+    "titulo": "Decisión de tasas, con proyecciones",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-06-09",
+    "titulo": "Reporte de estabilidad financiera",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-06-24",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-07-08",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-07-28",
+    "titulo": "Decisión de tasas",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-08-12",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-08-25",
+    "titulo": "Informe trimestral",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-08-26",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-09-15",
+    "titulo": "Decisión de tasas, con proyecciones",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-09-23",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-10-07",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-10-27",
+    "titulo": "Reunión de estrategia",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-11-04",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-11-17",
+    "titulo": "Decisión de tasas, con proyecciones",
+    "quien": "Reserva Federal"
+   },
+   {
+    "fecha": "2027-11-18",
+    "titulo": "Minutas de la última decisión",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-11-25",
+    "titulo": "Informe trimestral",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-12-08",
+    "titulo": "Reporte de estabilidad financiera",
+    "quien": "Banxico"
+   },
+   {
+    "fecha": "2027-12-16",
+    "titulo": "Decisión de tasas",
+    "quien": "Banxico"
+   }
+  ]
+ },
+ "notas": [
+  {
+   "id": 111,
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Trump ‘golpea’ a Wall Street tras ordenar ataque contra Cuba: ¿Cuánto caen las acciones HOY?",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/bmv-wall-street-hoy-28-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-28T16:36:09Z",
+   "menciona": []
+  },
+  {
+   "id": 100,
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Peso ‘resiente’ operación militar de Trump contra Cuba: Dólar abre en 19.92 unidades",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-28T15:44:57Z",
+   "menciona": []
+  },
+  {
+   "id": 60,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "El ataque de Estados Unidos a Cuba dispara la volatilidad en los mercados",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/28/ataque-estados-unidos-cuba-dispara-volatilidad-mercados",
+   "audio": null,
+   "publicada": "2026-12-28T15:30:46Z",
+   "menciona": []
+  },
+  {
+   "id": 1,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 28-12-26 | EUA lanza ataque de precisión contra Cuba; SK Hynix inicia producción de chips HBM4E; OCESA enfrenta mayores costos de producción",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-28-12-26--EUA-lanza-ataque-de-precisin-contra-Cuba-SK-Hynix-inicia-produccin-de-chips-HBM4E-OCESA-enfrenta-mayores-costos-de-produccin-e3v7m5v",
+   "audio": null,
+   "publicada": "2026-12-28T12:04:51Z",
+   "menciona": []
+  },
+  {
+   "id": 101,
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/donald-trump-ataca-a-cuba-y-sube-el-precio-del-dolar-peso-mexicano-se-deprecia/",
+   "audio": null,
+   "publicada": "2026-12-28T08:22:04Z",
+   "menciona": []
+  },
+  {
+   "id": 5,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 24-12-26 | Mercados positivos, tregua comercial, empleo MX y XPLR",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-24-12-26--Mercados-positivos--tregua-comercial--empleo-MX-y-XPLR-e3uvlom",
+   "audio": null,
+   "publicada": "2026-12-24T21:11:49Z",
+   "menciona": []
+  },
+  {
+   "id": 7,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 24-12-26 | EUA y China extienden tregua comercial; Toyota y Nissan exploran alianza; CFE asigna 12 proyectos renovables",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-24-12-26--EUA-y-China-extienden-tregua-comercial-Toyota-y-Nissan-exploran-alianza-CFE-asigna-12-proyectos-renovables-e3uur9j",
+   "audio": null,
+   "publicada": "2026-12-24T11:53:25Z",
+   "menciona": []
+  },
+  {
+   "id": 45,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "audio": null,
+   "publicada": "2026-12-24T07:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 9,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 23-12-26 | Mercados positivos, inflación MX, PCE y Axtel",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-23-12-26--Mercados-positivos--inflacin-MX--PCE-y-Axtel-e3utrvv",
+   "audio": null,
+   "publicada": "2026-12-23T22:43:05Z",
+   "menciona": []
+  },
+  {
+   "id": 61,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Arca Continental celebra 25 años de cotizar en la Bolsa Mexicana de Valores",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/23/arca-continental-celebra-25-aniversario-de-cotizar-en-la-bolsa-mexicana-de-valores",
+   "audio": null,
+   "publicada": "2026-12-23T22:16:52Z",
+   "menciona": [
+    "KO"
+   ]
+  },
+  {
+   "id": 62,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Dólar supera nuevamente los 20 pesos ante disparo de inflación en primera quincena de diciembre",
+   "resumen": "",
+   "enlace": "https://expansion.mx/economia/2026/12/23/dolar-supera-nuevamente-los-20-pesos-ante-disparo-de-inflacion-en-primera-quincena-de-diciembre",
+   "audio": null,
+   "publicada": "2026-12-23T15:33:12Z",
+   "menciona": []
+  },
+  {
+   "id": 11,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 23-12-26 | China evalúa restringir tierras raras; S&P recorta calificación de NVIDIA; Antimonopolio condiciona fusión de Volaris y Viva",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-23-12-26--China-evala-restringir-tierras-raras-SP-recorta-calificacin-de-NVIDIA-Antimonopolio-condiciona-fusin-de-Volaris-y-Viva-e3usmrd",
+   "audio": null,
+   "publicada": "2026-12-23T12:17:15Z",
+   "menciona": []
+  },
+  {
+   "id": 63,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Volaris cae en la BMV ante aval de fusión condicionada por CNA; nerviosismo en semiconductores pega a Wall Street",
+   "resumen": "",
+   "enlace": "https://expansion.mx/economia/2026/12/22/volaris-cae-en-la-bmv-ante-aval-de-fusion-condicionada-por-cna-nerviosismo-en-semiconductores-pega-a-wall-street",
+   "audio": null,
+   "publicada": "2026-12-22T23:54:57Z",
+   "menciona": []
+  },
+  {
+   "id": 12,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 22-12-26 | Mercados mixtos, chips, Nvidia y Volaris",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-22-12-26--Mercados-mixtos--chips--Nvidia-y-Volaris-e3urjdn",
+   "audio": null,
+   "publicada": "2026-12-22T22:55:30Z",
+   "menciona": []
+  },
+  {
+   "id": 64,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "S&P baja calificación de Nvidia por fallas en sus controles internos y riesgos regulatorios",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/22/s-p-baja-calificacion-de-nvidia-por-fallas-en-sus-controles-internos-y-riesgos-regulatorios",
+   "audio": null,
+   "publicada": "2026-12-22T22:20:22Z",
+   "menciona": []
+  },
+  {
+   "id": 65,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Inversionistas celebran cambios en el América mientras la BMV opera con ganancias",
+   "resumen": "",
+   "enlace": "https://expansion.mx/economia/2026/12/22/acciones-america-disparan-bmv-hoy",
+   "audio": null,
+   "publicada": "2026-12-22T17:38:56Z",
+   "menciona": []
+  },
+  {
+   "id": 14,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 22-12-26 | Congreso de EUA aprueba restricciones a chips; Anthropic lanza nuevos modelos de IA; Banxico descarta diferencial mínimo de tasas",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-22-12-26--Congreso-de-EUA-aprueba-restricciones-a-chips-Anthropic-lanza-nuevos-modelos-de-IA-Banxico-descarta-diferencial-mnimo-de-tasas-e3uqd17",
+   "audio": null,
+   "publicada": "2026-12-22T12:19:52Z",
+   "menciona": []
+  },
+  {
+   "id": 15,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 21-12-26 | Mercados mixtos, Anthropic, X-Energy y peso MX",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-21-12-26--Mercados-mixtos--Anthropic--X-Energy-y-peso-MX-e3up7v4",
+   "audio": null,
+   "publicada": "2026-12-21T22:59:30Z",
+   "menciona": [
+    "GOOGL"
+   ]
+  },
+  {
+   "id": 66,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Dólar cierra en 19.93 pesos; moneda mexicana tiene su mejor jornada desde el 4 de noviembre",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre",
+   "audio": null,
+   "publicada": "2026-12-21T22:29:54Z",
+   "menciona": []
+  },
+  {
+   "id": 105,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "El Consejo de Estabilidad del Sistema Financiero actualiza su balance de riesgos",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BACB71956-68CD-FEE7-60A8-FDDA4F0BE626%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-21T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 67,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "México invierte más en acciones, activos de fondos de renta variable crecen 18.7%",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/21/mexico-invierte-mas-acciones-activos-fondos-renta-variable",
+   "audio": null,
+   "publicada": "2026-12-21T16:19:23Z",
+   "menciona": []
+  },
+  {
+   "id": 68,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Tipo de cambio abre por debajo de los 20 pesos ante debilidad del dólar",
+   "resumen": "",
+   "enlace": "https://expansion.mx/economia/2026/12/21/tipo-de-cambio-abre-por-debajo-de-los-20-pesos-ante-debilidad-del-dolar",
+   "audio": null,
+   "publicada": "2026-12-21T15:14:04Z",
+   "menciona": []
+  },
+  {
+   "id": 17,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 21-12-26 | Senado de EUA frena chips a China; Anthropic llega al Nasdaq 100; Hacienda prioriza deuda interna",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-21-12-26--Senado-de-EUA-frena-chips-a-China-Anthropic-llega-al-Nasdaq-100-Hacienda-prioriza-deuda-interna-e3unmmv",
+   "audio": null,
+   "publicada": "2026-12-21T11:54:53Z",
+   "menciona": [
+    "GOOGL"
+   ]
+  },
+  {
+   "id": 47,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "audio": null,
+   "publicada": "2026-12-21T11:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 46,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "audio": null,
+   "publicada": "2026-12-21T11:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 48,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Philip R. Lane: The December 2026 monetary policy decision",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "audio": null,
+   "publicada": "2026-12-21T00:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 69,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Dólar se dispara a 20.14 pesos; moneda mexicana acumula cinco semanas de depreciación",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/18/peso-acumula-cinco-semanas-depreciacion-20-14-por-dolar",
+   "audio": null,
+   "publicada": "2026-12-18T23:31:16Z",
+   "menciona": []
+  },
+  {
+   "id": 70,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Palacio de Hierro obtiene financiamento por 3,500 mdp en la BMV ante presiones en su plan de inversión",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones",
+   "audio": null,
+   "publicada": "2026-12-18T20:22:24Z",
+   "menciona": []
+  },
+  {
+   "id": 107,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Publicación de la Encuesta Nacional sobre las Finanzas de los Hogares (ENFIH) 2023",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BEA7E8736-56F7-099E-F46C-33931D68D8B1%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-18T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 106,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Calendario de Publicación para 2027 de la Encuesta sobre las Expectativas de los Especialistas en Economía del Sector Privado",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BFBC891DF-DA9F-C1EE-19F6-6E4860CDE6CE%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-18T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 71,
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "El dólar rompe la barrera de los 20 pesos y la moneda mexicana lidera las pérdidas entre emergentes",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos",
+   "audio": null,
+   "publicada": "2026-12-18T15:11:56Z",
+   "menciona": []
+  },
+  {
+   "id": 49,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "audio": null,
+   "publicada": "2026-12-18T14:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 22,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 18-12-26 | Japón eleva su tasa a máximos desde 1995; Micron decepciona con sus previsiones; Nike registra caída histórica en China",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-18-12-26--Japn-eleva-su-tasa-a-mximos-desde-1995-Micron-decepciona-con-sus-previsiones-Nike-registra-cada-histrica-en-China-e3uh53h",
+   "audio": null,
+   "publicada": "2026-12-18T11:58:29Z",
+   "menciona": [
+    "NKE"
+   ]
+  },
+  {
+   "id": 50,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "ECB wage tracker at 2.7% in 2027",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "audio": null,
+   "publicada": "2026-12-18T09:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 24,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 17-12-26 | Mercados suben con fuerza, Banxico y Micron",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-17-12-26--Mercados-suben-con-fuerza--Banxico-y-Micron-e3ug3jj",
+   "audio": null,
+   "publicada": "2026-12-17T23:24:22Z",
+   "menciona": []
+  },
+  {
+   "id": 102,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "El objetivo para la Tasa de Interés Interbancaria a 1 día (tasa objetivo) se mantiene sin cambio en 6.25 por ciento",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-17T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 51,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "audio": null,
+   "publicada": "2026-12-17T14:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 52,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Monetary policy decisions",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "audio": null,
+   "publicada": "2026-12-17T13:15:00Z",
+   "menciona": []
+  },
+  {
+   "id": 25,
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 17-12-26 | Lutnick comparece por chips de NVIDIA; repunta el petróleo; Samsung planea invertir más en EUA; Micron y Apple amplían alianza",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-17-12-26--Lutnick-comparece-por-chips-de-NVIDIA-repunta-el-petrleo-Samsung-planea-invertir-ms-en-EUA-Micron-y-Apple-amplan-alianza-e3ueraj",
+   "audio": null,
+   "publicada": "2026-12-17T11:49:58Z",
+   "menciona": [
+    "AAPL"
+   ]
+  },
+  {
+   "id": 108,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Cuarta sesión de 2026 del Comité Técnico del Fondo de Pensiones para el Bienestar",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BCF7A3FCA-29F1-EC4F-C544-37CBC61B2CAC%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-16T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 53,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "ECB selects design for new euro banknotes",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "audio": null,
+   "publicada": "2026-12-14T16:40:00Z",
+   "menciona": []
+  },
+  {
+   "id": 54,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "audio": null,
+   "publicada": "2026-12-14T15:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 55,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Frank Elderson: Interview with Milano Finanza",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "audio": null,
+   "publicada": "2026-12-10T07:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 42,
+   "fuente": "Reserva Federal",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "resumen": "",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "audio": null,
+   "publicada": "2026-12-09T19:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 41,
+   "fuente": "Reserva Federal",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Federal Reserve issues FOMC statement",
+   "resumen": "",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "audio": null,
+   "publicada": "2026-12-09T19:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 56,
+   "fuente": "Banco Central Europeo",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "resumen": "",
+   "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "audio": null,
+   "publicada": "2026-12-09T17:30:00Z",
+   "menciona": []
+  },
+  {
+   "id": 110,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Publicación de las nuevas Disposiciones de carácter general aplicables a las redes de medios de disposición",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BD876E302-D420-D907-F89D-06272D555F7E%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-02T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 109,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Banco de México emite reformas a las Reglas para la organización, funcionamiento y operación de cámaras de compensación para pagos con tarjetas",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BDB644B28-B2BD-E35B-43E1-66BAF97873D3%7D.pdf",
+   "audio": null,
+   "publicada": "2026-12-02T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 104,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Informe trimestral, julio-septiembre 2026",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/informes-trimestrales/%7B86A3ED7D-A51D-F541-E160-2FF96DFF2373%7D.pdf",
+   "audio": null,
+   "publicada": "2026-11-26T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 43,
+   "fuente": "Reserva Federal",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "resumen": "",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "audio": null,
+   "publicada": "2026-11-24T19:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 103,
+   "fuente": "Banxico",
+   "nivel": 1,
+   "tipo": "comunicado",
+   "titulo": "Minuta de la reunión de la Junta de Gobierno del Banco de México, con motivo de la decisión de política monetaria anunciada el 5 de noviembre de 2026",
+   "resumen": "",
+   "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/minutas-de-las-decisiones-de-politica-monetaria/%7BFF5D1AD4-3138-F1D7-ACE6-2D54E7072094%7D.pdf",
+   "audio": null,
+   "publicada": "2026-11-19T18:00:00Z",
+   "menciona": []
+  },
+  {
+   "id": 44,
+   "fuente": "Reserva Federal",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "resumen": "",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "audio": null,
+   "publicada": "2026-11-18T19:00:00Z",
+   "menciona": []
+  }
+ ]
+}
