@@ -53,38 +53,38 @@
   {
    "nombre": "Banxico",
    "nivel": 1,
-   "exito": "2026-12-28T18:13:16.537764Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:24:36Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
-   "exito": "2026-12-28T18:13:16.537764Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:24:36Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
-   "exito": "2026-12-28T18:13:16.537764Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:24:36Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
-   "exito": "2026-12-28T18:13:16.537764Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:24:36Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
-   "exito": "2026-12-28T18:13:16.537764Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:24:36Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
-   "exito": "2026-12-28T18:13:16.537764Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:24:36Z"
   }
  ],
  "agenda": {
@@ -255,7 +255,6 @@
  },
  "notas": [
   {
-   "id": 111,
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
@@ -264,10 +263,10 @@
    "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/bmv-wall-street-hoy-28-de-diciembre-de-2026/",
    "audio": null,
    "publicada": "2026-12-28T16:36:09Z",
-   "menciona": []
+   "menciona": [],
+   "id": 1
   },
   {
-   "id": 100,
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
@@ -276,10 +275,10 @@
    "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
    "audio": null,
    "publicada": "2026-12-28T15:44:57Z",
-   "menciona": []
+   "menciona": [],
+   "id": 2
   },
   {
-   "id": 60,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -288,22 +287,22 @@
    "enlace": "https://expansion.mx/mercados/2026/12/28/ataque-estados-unidos-cuba-dispara-volatilidad-mercados",
    "audio": null,
    "publicada": "2026-12-28T15:30:46Z",
-   "menciona": []
+   "menciona": [],
+   "id": 3
   },
   {
-   "id": 1,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 28-12-26 | EUA lanza ataque de precisión contra Cuba; SK Hynix inicia producción de chips HBM4E; OCESA enfrenta mayores costos de producción",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-28-12-26--EUA-lanza-ataque-de-precisin-contra-Cuba-SK-Hynix-inicia-produccin-de-chips-HBM4E-OCESA-enfrenta-mayores-costos-de-produccin-e3v7m5v",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132421247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F850be4a5-aedf-27ef-6b53-391735c404ef.mp3",
    "publicada": "2026-12-28T12:04:51Z",
-   "menciona": []
+   "menciona": [],
+   "id": 4
   },
   {
-   "id": 101,
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
@@ -312,34 +311,34 @@
    "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/donald-trump-ataca-a-cuba-y-sube-el-precio-del-dolar-peso-mexicano-se-deprecia/",
    "audio": null,
    "publicada": "2026-12-28T08:22:04Z",
-   "menciona": []
+   "menciona": [],
+   "id": 5
   },
   {
-   "id": 5,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "cierre",
    "titulo": "THE RECAP 24-12-26 | Mercados positivos, tregua comercial, empleo MX y XPLR",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-24-12-26--Mercados-positivos--tregua-comercial--empleo-MX-y-XPLR-e3uvlom",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132158678/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F72552dea-d249-cbbe-18f4-280a58870c91.mp3",
    "publicada": "2026-12-24T21:11:49Z",
-   "menciona": []
+   "menciona": [],
+   "id": 6
   },
   {
-   "id": 7,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 24-12-26 | EUA y China extienden tregua comercial; Toyota y Nissan exploran alianza; CFE asigna 12 proyectos renovables",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-24-12-26--EUA-y-China-extienden-tregua-comercial-Toyota-y-Nissan-exploran-alianza-CFE-asigna-12-proyectos-renovables-e3uur9j",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132131571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Ff39d9a29-4d31-57a0-3d5d-82cf8b760972.mp3",
    "publicada": "2026-12-24T11:53:25Z",
-   "menciona": []
+   "menciona": [],
+   "id": 7
   },
   {
-   "id": 45,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -348,22 +347,22 @@
    "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
    "audio": null,
    "publicada": "2026-12-24T07:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 8
   },
   {
-   "id": 9,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "cierre",
    "titulo": "THE RECAP 23-12-26 | Mercados positivos, inflación MX, PCE y Axtel",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-23-12-26--Mercados-positivos--inflacin-MX--PCE-y-Axtel-e3utrvv",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132099519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1a585c28-a0d1-055e-fff1-76c5d61111d9.mp3",
    "publicada": "2026-12-23T22:43:05Z",
-   "menciona": []
+   "menciona": [],
+   "id": 9
   },
   {
-   "id": 61,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -374,10 +373,10 @@
    "publicada": "2026-12-23T22:16:52Z",
    "menciona": [
     "KO"
-   ]
+   ],
+   "id": 10
   },
   {
-   "id": 62,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -386,22 +385,22 @@
    "enlace": "https://expansion.mx/economia/2026/12/23/dolar-supera-nuevamente-los-20-pesos-ante-disparo-de-inflacion-en-primera-quincena-de-diciembre",
    "audio": null,
    "publicada": "2026-12-23T15:33:12Z",
-   "menciona": []
+   "menciona": [],
+   "id": 11
   },
   {
-   "id": 11,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 23-12-26 | China evalúa restringir tierras raras; S&P recorta calificación de NVIDIA; Antimonopolio condiciona fusión de Volaris y Viva",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-23-12-26--China-evala-restringir-tierras-raras-SP-recorta-calificacin-de-NVIDIA-Antimonopolio-condiciona-fusin-de-Volaris-y-Viva-e3usmrd",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132061485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fd831fe92-72ef-a24e-de36-5a631d0072cc.mp3",
    "publicada": "2026-12-23T12:17:15Z",
-   "menciona": []
+   "menciona": [],
+   "id": 12
   },
   {
-   "id": 63,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -410,22 +409,22 @@
    "enlace": "https://expansion.mx/economia/2026/12/22/volaris-cae-en-la-bmv-ante-aval-de-fusion-condicionada-por-cna-nerviosismo-en-semiconductores-pega-a-wall-street",
    "audio": null,
    "publicada": "2026-12-22T23:54:57Z",
-   "menciona": []
+   "menciona": [],
+   "id": 13
   },
   {
-   "id": 12,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "cierre",
    "titulo": "THE RECAP 22-12-26 | Mercados mixtos, chips, Nvidia y Volaris",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-22-12-26--Mercados-mixtos--chips--Nvidia-y-Volaris-e3urjdn",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132025207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fcd31cecf-35d5-1cfc-6ec3-f1928c92fab2.mp3",
    "publicada": "2026-12-22T22:55:30Z",
-   "menciona": []
+   "menciona": [],
+   "id": 14
   },
   {
-   "id": 64,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -434,10 +433,10 @@
    "enlace": "https://expansion.mx/mercados/2026/12/22/s-p-baja-calificacion-de-nvidia-por-fallas-en-sus-controles-internos-y-riesgos-regulatorios",
    "audio": null,
    "publicada": "2026-12-22T22:20:22Z",
-   "menciona": []
+   "menciona": [],
+   "id": 15
   },
   {
-   "id": 65,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -446,36 +445,36 @@
    "enlace": "https://expansion.mx/economia/2026/12/22/acciones-america-disparan-bmv-hoy",
    "audio": null,
    "publicada": "2026-12-22T17:38:56Z",
-   "menciona": []
+   "menciona": [],
+   "id": 16
   },
   {
-   "id": 14,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 22-12-26 | Congreso de EUA aprueba restricciones a chips; Anthropic lanza nuevos modelos de IA; Banxico descarta diferencial mínimo de tasas",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-22-12-26--Congreso-de-EUA-aprueba-restricciones-a-chips-Anthropic-lanza-nuevos-modelos-de-IA-Banxico-descarta-diferencial-mnimo-de-tasas-e3uqd17",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131985895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8c7195e8-31c3-175d-aac1-488492a77f2a.mp3",
    "publicada": "2026-12-22T12:19:52Z",
-   "menciona": []
+   "menciona": [],
+   "id": 17
   },
   {
-   "id": 15,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "cierre",
    "titulo": "THE RECAP 21-12-26 | Mercados mixtos, Anthropic, X-Energy y peso MX",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-21-12-26--Mercados-mixtos--Anthropic--X-Energy-y-peso-MX-e3up7v4",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131947940/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fd17b8df1-1076-bc0b-84fb-aa17d52c726f.mp3",
    "publicada": "2026-12-21T22:59:30Z",
    "menciona": [
     "GOOGL"
-   ]
+   ],
+   "id": 18
   },
   {
-   "id": 66,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -484,10 +483,10 @@
    "enlace": "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre",
    "audio": null,
    "publicada": "2026-12-21T22:29:54Z",
-   "menciona": []
+   "menciona": [],
+   "id": 19
   },
   {
-   "id": 105,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -496,10 +495,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BACB71956-68CD-FEE7-60A8-FDDA4F0BE626%7D.pdf",
    "audio": null,
    "publicada": "2026-12-21T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 20
   },
   {
-   "id": 67,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -508,10 +507,10 @@
    "enlace": "https://expansion.mx/mercados/2026/12/21/mexico-invierte-mas-acciones-activos-fondos-renta-variable",
    "audio": null,
    "publicada": "2026-12-21T16:19:23Z",
-   "menciona": []
+   "menciona": [],
+   "id": 21
   },
   {
-   "id": 68,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -520,24 +519,24 @@
    "enlace": "https://expansion.mx/economia/2026/12/21/tipo-de-cambio-abre-por-debajo-de-los-20-pesos-ante-debilidad-del-dolar",
    "audio": null,
    "publicada": "2026-12-21T15:14:04Z",
-   "menciona": []
+   "menciona": [],
+   "id": 22
   },
   {
-   "id": 17,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 21-12-26 | Senado de EUA frena chips a China; Anthropic llega al Nasdaq 100; Hacienda prioriza deuda interna",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-21-12-26--Senado-de-EUA-frena-chips-a-China-Anthropic-llega-al-Nasdaq-100-Hacienda-prioriza-deuda-interna-e3unmmv",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131897503/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fd76fe3bd-cdf1-82ed-2084-aa6621628747.mp3",
    "publicada": "2026-12-21T11:54:53Z",
    "menciona": [
     "GOOGL"
-   ]
+   ],
+   "id": 23
   },
   {
-   "id": 47,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -546,10 +545,10 @@
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 24
   },
   {
-   "id": 46,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -558,10 +557,10 @@
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 25
   },
   {
-   "id": 48,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -570,10 +569,10 @@
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
    "audio": null,
    "publicada": "2026-12-21T00:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 26
   },
   {
-   "id": 69,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -582,10 +581,10 @@
    "enlace": "https://expansion.mx/mercados/2026/12/18/peso-acumula-cinco-semanas-depreciacion-20-14-por-dolar",
    "audio": null,
    "publicada": "2026-12-18T23:31:16Z",
-   "menciona": []
+   "menciona": [],
+   "id": 27
   },
   {
-   "id": 70,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -594,10 +593,10 @@
    "enlace": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones",
    "audio": null,
    "publicada": "2026-12-18T20:22:24Z",
-   "menciona": []
+   "menciona": [],
+   "id": 28
   },
   {
-   "id": 107,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -606,10 +605,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BEA7E8736-56F7-099E-F46C-33931D68D8B1%7D.pdf",
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 29
   },
   {
-   "id": 106,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -618,10 +617,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BFBC891DF-DA9F-C1EE-19F6-6E4860CDE6CE%7D.pdf",
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 30
   },
   {
-   "id": 71,
    "fuente": "Expansión",
    "nivel": 2,
    "tipo": "nota",
@@ -630,10 +629,10 @@
    "enlace": "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos",
    "audio": null,
    "publicada": "2026-12-18T15:11:56Z",
-   "menciona": []
+   "menciona": [],
+   "id": 31
   },
   {
-   "id": 49,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -642,24 +641,24 @@
    "enlace": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
    "audio": null,
    "publicada": "2026-12-18T14:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 32
   },
   {
-   "id": 22,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 18-12-26 | Japón eleva su tasa a máximos desde 1995; Micron decepciona con sus previsiones; Nike registra caída histórica en China",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-18-12-26--Japn-eleva-su-tasa-a-mximos-desde-1995-Micron-decepciona-con-sus-previsiones-Nike-registra-cada-histrica-en-China-e3uh53h",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131682865/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Ff4197cdd-508e-4ca1-f0ff-3bfd639b8305.mp3",
    "publicada": "2026-12-18T11:58:29Z",
    "menciona": [
     "NKE"
-   ]
+   ],
+   "id": 33
   },
   {
-   "id": 50,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -668,22 +667,22 @@
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
    "audio": null,
    "publicada": "2026-12-18T09:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 34
   },
   {
-   "id": 24,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "cierre",
    "titulo": "THE RECAP 17-12-26 | Mercados suben con fuerza, Banxico y Micron",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-17-12-26--Mercados-suben-con-fuerza--Banxico-y-Micron-e3ug3jj",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131648563/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1876eff6-5083-b8cb-4cff-0ade081187d3.mp3",
    "publicada": "2026-12-17T23:24:22Z",
-   "menciona": []
+   "menciona": [],
+   "id": 35
   },
   {
-   "id": 102,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -692,10 +691,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf",
    "audio": null,
    "publicada": "2026-12-17T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 36
   },
   {
-   "id": 51,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -704,10 +703,10 @@
    "enlace": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
    "audio": null,
    "publicada": "2026-12-17T14:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 37
   },
   {
-   "id": 52,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -716,24 +715,24 @@
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "audio": null,
    "publicada": "2026-12-17T13:15:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 38
   },
   {
-   "id": 25,
    "fuente": "GBM, podcast",
    "nivel": 3,
    "tipo": "apertura",
    "titulo": "THE MORNING 17-12-26 | Lutnick comparece por chips de NVIDIA; repunta el petróleo; Samsung planea invertir más en EUA; Micron y Apple amplían alianza",
    "resumen": "",
    "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-17-12-26--Lutnick-comparece-por-chips-de-NVIDIA-repunta-el-petrleo-Samsung-planea-invertir-ms-en-EUA-Micron-y-Apple-amplan-alianza-e3ueraj",
-   "audio": null,
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131607315/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F18251142-35b4-f159-8e68-85227ba55748.mp3",
    "publicada": "2026-12-17T11:49:58Z",
    "menciona": [
     "AAPL"
-   ]
+   ],
+   "id": 39
   },
   {
-   "id": 108,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -742,10 +741,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BCF7A3FCA-29F1-EC4F-C544-37CBC61B2CAC%7D.pdf",
    "audio": null,
    "publicada": "2026-12-16T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 40
   },
   {
-   "id": 53,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -754,10 +753,10 @@
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
    "audio": null,
    "publicada": "2026-12-14T16:40:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 41
   },
   {
-   "id": 54,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -766,10 +765,10 @@
    "enlace": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
    "audio": null,
    "publicada": "2026-12-14T15:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 42
   },
   {
-   "id": 55,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -778,10 +777,10 @@
    "enlace": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "audio": null,
    "publicada": "2026-12-10T07:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 43
   },
   {
-   "id": 42,
    "fuente": "Reserva Federal",
    "nivel": 1,
    "tipo": "nota",
@@ -790,10 +789,10 @@
    "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "audio": null,
    "publicada": "2026-12-09T19:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 44
   },
   {
-   "id": 41,
    "fuente": "Reserva Federal",
    "nivel": 1,
    "tipo": "nota",
@@ -802,10 +801,10 @@
    "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "audio": null,
    "publicada": "2026-12-09T19:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 45
   },
   {
-   "id": 56,
    "fuente": "Banco Central Europeo",
    "nivel": 1,
    "tipo": "nota",
@@ -814,10 +813,10 @@
    "enlace": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "audio": null,
    "publicada": "2026-12-09T17:30:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 46
   },
   {
-   "id": 110,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -826,10 +825,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BD876E302-D420-D907-F89D-06272D555F7E%7D.pdf",
    "audio": null,
    "publicada": "2026-12-02T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 47
   },
   {
-   "id": 109,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -838,10 +837,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BDB644B28-B2BD-E35B-43E1-66BAF97873D3%7D.pdf",
    "audio": null,
    "publicada": "2026-12-02T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 48
   },
   {
-   "id": 104,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -850,10 +849,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/informes-trimestrales/%7B86A3ED7D-A51D-F541-E160-2FF96DFF2373%7D.pdf",
    "audio": null,
    "publicada": "2026-11-26T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 49
   },
   {
-   "id": 43,
    "fuente": "Reserva Federal",
    "nivel": 1,
    "tipo": "nota",
@@ -862,10 +861,10 @@
    "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "audio": null,
    "publicada": "2026-11-24T19:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 50
   },
   {
-   "id": 103,
    "fuente": "Banxico",
    "nivel": 1,
    "tipo": "comunicado",
@@ -874,10 +873,10 @@
    "enlace": "https://www.banxico.org.mx/publicaciones-y-prensa/minutas-de-las-decisiones-de-politica-monetaria/%7BFF5D1AD4-3138-F1D7-ACE6-2D54E7072094%7D.pdf",
    "audio": null,
    "publicada": "2026-11-19T18:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 51
   },
   {
-   "id": 44,
    "fuente": "Reserva Federal",
    "nivel": 1,
    "tipo": "nota",
@@ -886,7 +885,8 @@
    "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
    "audio": null,
    "publicada": "2026-11-18T19:00:00Z",
-   "menciona": []
+   "menciona": [],
+   "id": 52
   }
  ]
 }
