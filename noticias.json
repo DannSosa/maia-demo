@@ -53,38 +53,38 @@
   {
    "nombre": "Banxico",
    "nivel": 1,
-   "fallo": false,
-   "exito": "2026-12-28T18:24:36Z"
+   "exito": "2026-12-28T18:23:51.135914Z",
+   "fallo": false
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
-   "fallo": false,
-   "exito": "2026-12-28T18:24:36Z"
+   "exito": "2026-12-28T18:23:51.135914Z",
+   "fallo": false
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
-   "fallo": false,
-   "exito": "2026-12-28T18:24:36Z"
+   "exito": "2026-12-28T18:23:51.135914Z",
+   "fallo": false
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
-   "fallo": false,
-   "exito": "2026-12-28T18:24:36Z"
+   "exito": "2026-12-28T18:23:51.135914Z",
+   "fallo": false
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
-   "fallo": false,
-   "exito": "2026-12-28T18:24:36Z"
+   "exito": "2026-12-28T18:23:51.135914Z",
+   "fallo": false
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
-   "fallo": false,
-   "exito": "2026-12-28T18:24:36Z"
+   "exito": "2026-12-28T18:23:51.135914Z",
+   "fallo": false
   }
  ],
  "agenda": {
