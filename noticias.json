@@ -13,8 +13,8 @@
    "nombre": "Euro",
    "unidad": "pesos",
    "termino": null,
-   "valor": 21.2237,
-   "fecha": "2026-12-24"
+   "valor": 21.2664,
+   "fecha": "2026-12-28"
   },
   {
    "clave": "tasa_objetivo",
@@ -29,8 +29,8 @@
    "nombre": "TIIE a 28 días",
    "unidad": "pct",
    "termino": "tiie",
-   "valor": 6.5348,
-   "fecha": "2026-12-28"
+   "valor": 6.6051,
+   "fecha": "2026-12-29"
   },
   {
    "clave": "cetes28",
@@ -53,38 +53,38 @@
   {
    "nombre": "Banxico",
    "nivel": 1,
-   "exito": "2026-12-28T18:23:51.135914Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:36:32Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
-   "exito": "2026-12-28T18:23:51.135914Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:36:32Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
-   "exito": "2026-12-28T18:23:51.135914Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:36:32Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
-   "exito": "2026-12-28T18:23:51.135914Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:36:32Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
-   "exito": "2026-12-28T18:23:51.135914Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:36:32Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
-   "exito": "2026-12-28T18:23:51.135914Z",
-   "fallo": false
+   "fallo": false,
+   "exito": "2026-12-28T18:36:32Z"
   }
  ],
  "agenda": {
