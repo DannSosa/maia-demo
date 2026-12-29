@@ -22,7 +22,7 @@
    "unidad": "pct",
    "termino": "tasa_objetivo",
    "valor": 6.25,
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   },
   {
    "clave": "tiie28",
@@ -54,37 +54,37 @@
    "nombre": "Banxico",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-28T18:36:32Z"
+   "exito": "2026-12-29T04:40:12Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
    "fallo": false,
-   "exito": "2026-12-28T18:36:32Z"
+   "exito": "2026-12-29T04:40:12Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-28T18:36:32Z"
+   "exito": "2026-12-29T04:40:12Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-28T18:36:32Z"
+   "exito": "2026-12-29T04:40:12Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-28T18:36:32Z"
+   "exito": "2026-12-29T04:40:12Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-28T18:36:32Z"
+   "exito": "2026-12-29T04:40:12Z"
   }
  ],
  "agenda": {
@@ -255,14 +255,14 @@
  },
  "notas": [
   {
-   "fuente": "El Financiero",
-   "nivel": 2,
-   "tipo": "nota",
-   "titulo": "Trump ‘golpea’ a Wall Street tras ordenar ataque contra Cuba: ¿Cuánto caen las acciones HOY?",
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 28-12-26 | Mercados mixtos, Cuba, Axtel y Moderna",
    "resumen": "",
-   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/bmv-wall-street-hoy-28-de-diciembre-de-2026/",
-   "audio": null,
-   "publicada": "2026-12-28T16:36:09Z",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-28-12-26--Mercados-mixtos--Cuba--Axtel-y-Moderna-e3v9b90",
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132475616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fd17866d4-3d41-cebe-09dd-94116ba4f31e.mp3",
+   "publicada": "2026-12-28T22:51:53Z",
    "menciona": [],
    "id": 1
   },
@@ -270,13 +270,25 @@
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
-   "titulo": "Peso ‘resiente’ operación militar de Trump contra Cuba: Dólar abre en 19.92 unidades",
+   "titulo": "Wall Street cierra ‘hibernado’ por decisiones de Donald Trump: Así operaron los mercados HOY",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/bmv-wall-street-hoy-28-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-28T22:19:42Z",
+   "menciona": [],
+   "id": 2
+  },
+  {
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Peso se acerca a las 20 unidades por operación militar de Trump contra Cuba: ¿Cómo cerró el dólar HOY?",
    "resumen": "",
    "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
    "audio": null,
-   "publicada": "2026-12-28T15:44:57Z",
+   "publicada": "2026-12-28T21:33:48Z",
    "menciona": [],
-   "id": 2
+   "id": 3
   },
   {
    "fuente": "Expansión",
@@ -288,7 +300,7 @@
    "audio": null,
    "publicada": "2026-12-28T15:30:46Z",
    "menciona": [],
-   "id": 3
+   "id": 4
   },
   {
    "fuente": "GBM, podcast",
@@ -300,7 +312,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132421247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F850be4a5-aedf-27ef-6b53-391735c404ef.mp3",
    "publicada": "2026-12-28T12:04:51Z",
    "menciona": [],
-   "id": 4
+   "id": 5
   },
   {
    "fuente": "El Financiero",
@@ -312,7 +324,7 @@
    "audio": null,
    "publicada": "2026-12-28T08:22:04Z",
    "menciona": [],
-   "id": 5
+   "id": 6
   },
   {
    "fuente": "GBM, podcast",
@@ -324,7 +336,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132158678/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F72552dea-d249-cbbe-18f4-280a58870c91.mp3",
    "publicada": "2026-12-24T21:11:49Z",
    "menciona": [],
-   "id": 6
+   "id": 7
   },
   {
    "fuente": "GBM, podcast",
@@ -336,7 +348,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132131571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Ff39d9a29-4d31-57a0-3d5d-82cf8b760972.mp3",
    "publicada": "2026-12-24T11:53:25Z",
    "menciona": [],
-   "id": 7
+   "id": 8
   },
   {
    "fuente": "Banco Central Europeo",
@@ -348,7 +360,7 @@
    "audio": null,
    "publicada": "2026-12-24T07:00:00Z",
    "menciona": [],
-   "id": 8
+   "id": 9
   },
   {
    "fuente": "GBM, podcast",
@@ -360,7 +372,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132099519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1a585c28-a0d1-055e-fff1-76c5d61111d9.mp3",
    "publicada": "2026-12-23T22:43:05Z",
    "menciona": [],
-   "id": 9
+   "id": 10
   },
   {
    "fuente": "Expansión",
@@ -374,7 +386,7 @@
    "menciona": [
     "KO"
    ],
-   "id": 10
+   "id": 11
   },
   {
    "fuente": "Expansión",
@@ -386,7 +398,7 @@
    "audio": null,
    "publicada": "2026-12-23T15:33:12Z",
    "menciona": [],
-   "id": 11
+   "id": 12
   },
   {
    "fuente": "GBM, podcast",
@@ -398,7 +410,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132061485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fd831fe92-72ef-a24e-de36-5a631d0072cc.mp3",
    "publicada": "2026-12-23T12:17:15Z",
    "menciona": [],
-   "id": 12
+   "id": 13
   },
   {
    "fuente": "Expansión",
@@ -410,7 +422,7 @@
    "audio": null,
    "publicada": "2026-12-22T23:54:57Z",
    "menciona": [],
-   "id": 13
+   "id": 14
   },
   {
    "fuente": "GBM, podcast",
@@ -422,7 +434,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132025207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fcd31cecf-35d5-1cfc-6ec3-f1928c92fab2.mp3",
    "publicada": "2026-12-22T22:55:30Z",
    "menciona": [],
-   "id": 14
+   "id": 15
   },
   {
    "fuente": "Expansión",
@@ -434,7 +446,7 @@
    "audio": null,
    "publicada": "2026-12-22T22:20:22Z",
    "menciona": [],
-   "id": 15
+   "id": 16
   },
   {
    "fuente": "Expansión",
@@ -446,7 +458,7 @@
    "audio": null,
    "publicada": "2026-12-22T17:38:56Z",
    "menciona": [],
-   "id": 16
+   "id": 17
   },
   {
    "fuente": "GBM, podcast",
@@ -458,7 +470,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/131985895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8c7195e8-31c3-175d-aac1-488492a77f2a.mp3",
    "publicada": "2026-12-22T12:19:52Z",
    "menciona": [],
-   "id": 17
+   "id": 18
   },
   {
    "fuente": "GBM, podcast",
@@ -472,7 +484,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 18
+   "id": 19
   },
   {
    "fuente": "Expansión",
@@ -484,7 +496,7 @@
    "audio": null,
    "publicada": "2026-12-21T22:29:54Z",
    "menciona": [],
-   "id": 19
+   "id": 20
   },
   {
    "fuente": "Banxico",
@@ -496,7 +508,7 @@
    "audio": null,
    "publicada": "2026-12-21T18:00:00Z",
    "menciona": [],
-   "id": 20
+   "id": 21
   },
   {
    "fuente": "Expansión",
@@ -508,7 +520,7 @@
    "audio": null,
    "publicada": "2026-12-21T16:19:23Z",
    "menciona": [],
-   "id": 21
+   "id": 22
   },
   {
    "fuente": "Expansión",
@@ -520,7 +532,7 @@
    "audio": null,
    "publicada": "2026-12-21T15:14:04Z",
    "menciona": [],
-   "id": 22
+   "id": 23
   },
   {
    "fuente": "GBM, podcast",
@@ -534,7 +546,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 23
+   "id": 24
   },
   {
    "fuente": "Banco Central Europeo",
@@ -546,7 +558,7 @@
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
    "menciona": [],
-   "id": 24
+   "id": 25
   },
   {
    "fuente": "Banco Central Europeo",
@@ -558,7 +570,7 @@
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
    "menciona": [],
-   "id": 25
+   "id": 26
   },
   {
    "fuente": "Banco Central Europeo",
@@ -570,7 +582,7 @@
    "audio": null,
    "publicada": "2026-12-21T00:00:00Z",
    "menciona": [],
-   "id": 26
+   "id": 27
   },
   {
    "fuente": "Expansión",
@@ -582,7 +594,7 @@
    "audio": null,
    "publicada": "2026-12-18T23:31:16Z",
    "menciona": [],
-   "id": 27
+   "id": 28
   },
   {
    "fuente": "Expansión",
@@ -594,7 +606,7 @@
    "audio": null,
    "publicada": "2026-12-18T20:22:24Z",
    "menciona": [],
-   "id": 28
+   "id": 29
   },
   {
    "fuente": "Banxico",
@@ -606,7 +618,7 @@
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
    "menciona": [],
-   "id": 29
+   "id": 30
   },
   {
    "fuente": "Banxico",
@@ -618,7 +630,7 @@
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
    "menciona": [],
-   "id": 30
+   "id": 31
   },
   {
    "fuente": "Expansión",
@@ -630,7 +642,7 @@
    "audio": null,
    "publicada": "2026-12-18T15:11:56Z",
    "menciona": [],
-   "id": 31
+   "id": 32
   },
   {
    "fuente": "Banco Central Europeo",
@@ -642,7 +654,7 @@
    "audio": null,
    "publicada": "2026-12-18T14:00:00Z",
    "menciona": [],
-   "id": 32
+   "id": 33
   },
   {
    "fuente": "GBM, podcast",
@@ -656,7 +668,7 @@
    "menciona": [
     "NKE"
    ],
-   "id": 33
+   "id": 34
   },
   {
    "fuente": "Banco Central Europeo",
@@ -668,7 +680,7 @@
    "audio": null,
    "publicada": "2026-12-18T09:00:00Z",
    "menciona": [],
-   "id": 34
+   "id": 35
   },
   {
    "fuente": "GBM, podcast",
@@ -680,7 +692,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/131648563/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F1876eff6-5083-b8cb-4cff-0ade081187d3.mp3",
    "publicada": "2026-12-17T23:24:22Z",
    "menciona": [],
-   "id": 35
+   "id": 36
   },
   {
    "fuente": "Banxico",
@@ -692,7 +704,7 @@
    "audio": null,
    "publicada": "2026-12-17T18:00:00Z",
    "menciona": [],
-   "id": 36
+   "id": 37
   },
   {
    "fuente": "Banco Central Europeo",
@@ -704,7 +716,7 @@
    "audio": null,
    "publicada": "2026-12-17T14:00:00Z",
    "menciona": [],
-   "id": 37
+   "id": 38
   },
   {
    "fuente": "Banco Central Europeo",
@@ -716,20 +728,6 @@
    "audio": null,
    "publicada": "2026-12-17T13:15:00Z",
    "menciona": [],
-   "id": 38
-  },
-  {
-   "fuente": "GBM, podcast",
-   "nivel": 3,
-   "tipo": "apertura",
-   "titulo": "THE MORNING 17-12-26 | Lutnick comparece por chips de NVIDIA; repunta el petróleo; Samsung planea invertir más en EUA; Micron y Apple amplían alianza",
-   "resumen": "",
-   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-17-12-26--Lutnick-comparece-por-chips-de-NVIDIA-repunta-el-petrleo-Samsung-planea-invertir-ms-en-EUA-Micron-y-Apple-amplan-alianza-e3ueraj",
-   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131607315/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F18251142-35b4-f159-8e68-85227ba55748.mp3",
-   "publicada": "2026-12-17T11:49:58Z",
-   "menciona": [
-    "AAPL"
-   ],
    "id": 39
   },
   {
