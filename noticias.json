@@ -5,16 +5,16 @@
    "nombre": "Dólar FIX",
    "unidad": "pesos",
    "termino": "fix",
-   "valor": 19.8885,
-   "fecha": "2026-12-29"
+   "valor": 20.0067,
+   "fecha": "2026-12-30"
   },
   {
    "clave": "euro",
    "nombre": "Euro",
    "unidad": "pesos",
    "termino": null,
-   "valor": 21.2379,
-   "fecha": "2026-12-29"
+   "valor": 21.2191,
+   "fecha": "2026-12-30"
   },
   {
    "clave": "tasa_objetivo",
@@ -22,7 +22,7 @@
    "unidad": "pct",
    "termino": "tasa_objetivo",
    "valor": 6.25,
-   "fecha": "2026-12-30"
+   "fecha": "2026-12-31"
   },
   {
    "clave": "tiie28",
@@ -30,7 +30,7 @@
    "unidad": "pct",
    "termino": "tiie",
    "valor": 6.6051,
-   "fecha": "2026-12-30"
+   "fecha": "2026-12-31"
   },
   {
    "clave": "cetes28",
@@ -45,8 +45,8 @@
    "nombre": "UDI",
    "unidad": "pesos",
    "termino": "udi",
-   "valor": 9.01164,
-   "fecha": "2026-12-29"
+   "valor": 9.017358,
+   "fecha": "2026-12-30"
   }
  ],
  "fuentes": [
@@ -54,37 +54,37 @@
    "nombre": "Banxico",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-30T03:33:43Z"
+   "exito": "2026-12-30T20:18:00Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
    "fallo": false,
-   "exito": "2026-12-30T03:33:43Z"
+   "exito": "2026-12-30T20:18:00Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-30T03:33:43Z"
+   "exito": "2026-12-30T20:18:00Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-30T03:33:43Z"
+   "exito": "2026-12-30T20:18:00Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-30T03:33:43Z"
+   "exito": "2026-12-30T20:18:00Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-30T03:33:43Z"
+   "exito": "2026-12-30T20:18:00Z"
   }
  ],
  "agenda": {
@@ -255,6 +255,58 @@
  },
  "notas": [
   {
+   "fuente": "Reserva Federal",
+   "nivel": 1,
+   "tipo": "nota",
+   "titulo": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "resumen": "",
+   "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "audio": null,
+   "publicada": "2026-12-30T19:00:00Z",
+   "menciona": [],
+   "id": 1
+  },
+  {
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Wall Street inicia ‘temeroso’ por el robo de código de Gemini a Google: ¿Cuánto caen HOY sus acciones?",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/30/bmv-wall-street-hoy-30-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-30T16:55:31Z",
+   "menciona": [
+    "GOOGL"
+   ],
+   "id": 2
+  },
+  {
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Dólar ‘rasguña’ las 20 unidades por repunte del petróleo y tensión en la Fed: ¿Cuánto cae el peso HOY?",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/30/peso-dolar-precio-hoy-30-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-30T15:43:15Z",
+   "menciona": [],
+   "id": 3
+  },
+  {
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "apertura",
+   "titulo": "THE MORNING 30-12-26 | Fed publica minutas de su última reunión; Google confirma robo de código de Gemini; Cemex suministra concreto para plataforma eólica",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-30-12-26--Fed-publica-minutas-de-su-ltima-reunin-Google-confirma-robo-de-cdigo-de-Gemini-Cemex-suministra-concreto-para-plataforma-elica-e3vdj47",
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132614727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fcd4a53fc-d82e-8440-c7bf-29648e4706fd.mp3",
+   "publicada": "2026-12-30T11:58:29Z",
+   "menciona": [
+    "GOOGL"
+   ],
+   "id": 4
+  },
+  {
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
@@ -266,7 +318,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 1
+   "id": 5
   },
   {
    "fuente": "GBM, podcast",
@@ -278,7 +330,19 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132570460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fd7c335ab-ac58-c109-5057-b58886db8ab1.mp3",
    "publicada": "2026-12-29T23:13:58Z",
    "menciona": [],
-   "id": 2
+   "id": 6
+  },
+  {
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "El oro falla como refugio en 2026, pero se anticipa una recuperación en 2027",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/29/precio-oro-2027-pronostico-perspectiva",
+   "audio": null,
+   "publicada": "2026-12-29T21:50:25Z",
+   "menciona": [],
+   "id": 7
   },
   {
    "fuente": "El Financiero",
@@ -290,7 +354,7 @@
    "audio": null,
    "publicada": "2026-12-29T21:49:54Z",
    "menciona": [],
-   "id": 3
+   "id": 8
   },
   {
    "fuente": "GBM, podcast",
@@ -304,7 +368,7 @@
    "menciona": [
     "JNJ"
    ],
-   "id": 4
+   "id": 9
   },
   {
    "fuente": "Expansión",
@@ -316,7 +380,7 @@
    "audio": null,
    "publicada": "2026-12-29T00:16:21Z",
    "menciona": [],
-   "id": 5
+   "id": 10
   },
   {
    "fuente": "GBM, podcast",
@@ -328,7 +392,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132475616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fd17866d4-3d41-cebe-09dd-94116ba4f31e.mp3",
    "publicada": "2026-12-28T22:51:53Z",
    "menciona": [],
-   "id": 6
+   "id": 11
   },
   {
    "fuente": "El Financiero",
@@ -340,7 +404,7 @@
    "audio": null,
    "publicada": "2026-12-28T22:19:42Z",
    "menciona": [],
-   "id": 7
+   "id": 12
   },
   {
    "fuente": "El Financiero",
@@ -352,7 +416,7 @@
    "audio": null,
    "publicada": "2026-12-28T21:33:48Z",
    "menciona": [],
-   "id": 8
+   "id": 13
   },
   {
    "fuente": "Expansión",
@@ -364,7 +428,7 @@
    "audio": null,
    "publicada": "2026-12-28T15:30:46Z",
    "menciona": [],
-   "id": 9
+   "id": 14
   },
   {
    "fuente": "GBM, podcast",
@@ -376,7 +440,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132421247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F850be4a5-aedf-27ef-6b53-391735c404ef.mp3",
    "publicada": "2026-12-28T12:04:51Z",
    "menciona": [],
-   "id": 10
+   "id": 15
   },
   {
    "fuente": "El Financiero",
@@ -388,7 +452,7 @@
    "audio": null,
    "publicada": "2026-12-28T08:22:04Z",
    "menciona": [],
-   "id": 11
+   "id": 16
   },
   {
    "fuente": "GBM, podcast",
@@ -400,7 +464,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132158678/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F72552dea-d249-cbbe-18f4-280a58870c91.mp3",
    "publicada": "2026-12-24T21:11:49Z",
    "menciona": [],
-   "id": 12
+   "id": 17
   },
   {
    "fuente": "GBM, podcast",
@@ -412,7 +476,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132131571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Ff39d9a29-4d31-57a0-3d5d-82cf8b760972.mp3",
    "publicada": "2026-12-24T11:53:25Z",
    "menciona": [],
-   "id": 13
+   "id": 18
   },
   {
    "fuente": "Banco Central Europeo",
@@ -424,7 +488,7 @@
    "audio": null,
    "publicada": "2026-12-24T07:00:00Z",
    "menciona": [],
-   "id": 14
+   "id": 19
   },
   {
    "fuente": "GBM, podcast",
@@ -436,7 +500,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132099519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1a585c28-a0d1-055e-fff1-76c5d61111d9.mp3",
    "publicada": "2026-12-23T22:43:05Z",
    "menciona": [],
-   "id": 15
+   "id": 20
   },
   {
    "fuente": "Expansión",
@@ -450,7 +514,7 @@
    "menciona": [
     "KO"
    ],
-   "id": 16
+   "id": 21
   },
   {
    "fuente": "Expansión",
@@ -462,7 +526,7 @@
    "audio": null,
    "publicada": "2026-12-23T15:33:12Z",
    "menciona": [],
-   "id": 17
+   "id": 22
   },
   {
    "fuente": "GBM, podcast",
@@ -474,7 +538,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132061485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fd831fe92-72ef-a24e-de36-5a631d0072cc.mp3",
    "publicada": "2026-12-23T12:17:15Z",
    "menciona": [],
-   "id": 18
+   "id": 23
   },
   {
    "fuente": "Expansión",
@@ -486,7 +550,7 @@
    "audio": null,
    "publicada": "2026-12-22T23:54:57Z",
    "menciona": [],
-   "id": 19
+   "id": 24
   },
   {
    "fuente": "GBM, podcast",
@@ -498,7 +562,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132025207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fcd31cecf-35d5-1cfc-6ec3-f1928c92fab2.mp3",
    "publicada": "2026-12-22T22:55:30Z",
    "menciona": [],
-   "id": 20
+   "id": 25
   },
   {
    "fuente": "Expansión",
@@ -510,7 +574,7 @@
    "audio": null,
    "publicada": "2026-12-22T22:20:22Z",
    "menciona": [],
-   "id": 21
+   "id": 26
   },
   {
    "fuente": "Expansión",
@@ -522,7 +586,7 @@
    "audio": null,
    "publicada": "2026-12-22T17:38:56Z",
    "menciona": [],
-   "id": 22
+   "id": 27
   },
   {
    "fuente": "GBM, podcast",
@@ -534,7 +598,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/131985895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8c7195e8-31c3-175d-aac1-488492a77f2a.mp3",
    "publicada": "2026-12-22T12:19:52Z",
    "menciona": [],
-   "id": 23
+   "id": 28
   },
   {
    "fuente": "GBM, podcast",
@@ -548,7 +612,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 24
+   "id": 29
   },
   {
    "fuente": "Expansión",
@@ -560,7 +624,7 @@
    "audio": null,
    "publicada": "2026-12-21T22:29:54Z",
    "menciona": [],
-   "id": 25
+   "id": 30
   },
   {
    "fuente": "Banxico",
@@ -572,7 +636,7 @@
    "audio": null,
    "publicada": "2026-12-21T18:00:00Z",
    "menciona": [],
-   "id": 26
+   "id": 31
   },
   {
    "fuente": "Expansión",
@@ -584,7 +648,7 @@
    "audio": null,
    "publicada": "2026-12-21T16:19:23Z",
    "menciona": [],
-   "id": 27
+   "id": 32
   },
   {
    "fuente": "Expansión",
@@ -596,21 +660,7 @@
    "audio": null,
    "publicada": "2026-12-21T15:14:04Z",
    "menciona": [],
-   "id": 28
-  },
-  {
-   "fuente": "GBM, podcast",
-   "nivel": 3,
-   "tipo": "apertura",
-   "titulo": "THE MORNING 21-12-26 | Senado de EUA frena chips a China; Anthropic llega al Nasdaq 100; Hacienda prioriza deuda interna",
-   "resumen": "",
-   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-21-12-26--Senado-de-EUA-frena-chips-a-China-Anthropic-llega-al-Nasdaq-100-Hacienda-prioriza-deuda-interna-e3unmmv",
-   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131897503/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fd76fe3bd-cdf1-82ed-2084-aa6621628747.mp3",
-   "publicada": "2026-12-21T11:54:53Z",
-   "menciona": [
-    "GOOGL"
-   ],
-   "id": 29
+   "id": 33
   },
   {
    "fuente": "Banco Central Europeo",
@@ -622,7 +672,7 @@
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
    "menciona": [],
-   "id": 30
+   "id": 34
   },
   {
    "fuente": "Banco Central Europeo",
@@ -634,7 +684,7 @@
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
    "menciona": [],
-   "id": 31
+   "id": 35
   },
   {
    "fuente": "Banco Central Europeo",
@@ -646,7 +696,7 @@
    "audio": null,
    "publicada": "2026-12-21T00:00:00Z",
    "menciona": [],
-   "id": 32
+   "id": 36
   },
   {
    "fuente": "Expansión",
@@ -658,19 +708,7 @@
    "audio": null,
    "publicada": "2026-12-18T23:31:16Z",
    "menciona": [],
-   "id": 33
-  },
-  {
-   "fuente": "Expansión",
-   "nivel": 2,
-   "tipo": "nota",
-   "titulo": "Palacio de Hierro obtiene financiamento por 3,500 mdp en la BMV ante presiones en su plan de inversión",
-   "resumen": "",
-   "enlace": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones",
-   "audio": null,
-   "publicada": "2026-12-18T20:22:24Z",
-   "menciona": [],
-   "id": 34
+   "id": 37
   },
   {
    "fuente": "Banxico",
@@ -682,7 +720,7 @@
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
    "menciona": [],
-   "id": 35
+   "id": 38
   },
   {
    "fuente": "Banxico",
@@ -694,7 +732,7 @@
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
    "menciona": [],
-   "id": 36
+   "id": 39
   },
   {
    "fuente": "Banco Central Europeo",
@@ -706,7 +744,7 @@
    "audio": null,
    "publicada": "2026-12-18T14:00:00Z",
    "menciona": [],
-   "id": 37
+   "id": 40
   },
   {
    "fuente": "Banco Central Europeo",
@@ -718,7 +756,7 @@
    "audio": null,
    "publicada": "2026-12-18T09:00:00Z",
    "menciona": [],
-   "id": 38
+   "id": 41
   },
   {
    "fuente": "Banxico",
@@ -730,7 +768,7 @@
    "audio": null,
    "publicada": "2026-12-17T18:00:00Z",
    "menciona": [],
-   "id": 39
+   "id": 42
   },
   {
    "fuente": "Banco Central Europeo",
@@ -742,7 +780,7 @@
    "audio": null,
    "publicada": "2026-12-17T14:00:00Z",
    "menciona": [],
-   "id": 40
+   "id": 43
   },
   {
    "fuente": "Banco Central Europeo",
@@ -754,7 +792,7 @@
    "audio": null,
    "publicada": "2026-12-17T13:15:00Z",
    "menciona": [],
-   "id": 41
+   "id": 44
   },
   {
    "fuente": "Banxico",
@@ -766,7 +804,7 @@
    "audio": null,
    "publicada": "2026-12-16T18:00:00Z",
    "menciona": [],
-   "id": 42
+   "id": 45
   },
   {
    "fuente": "Banco Central Europeo",
@@ -778,7 +816,7 @@
    "audio": null,
    "publicada": "2026-12-14T16:40:00Z",
    "menciona": [],
-   "id": 43
+   "id": 46
   },
   {
    "fuente": "Banco Central Europeo",
@@ -790,7 +828,7 @@
    "audio": null,
    "publicada": "2026-12-14T15:00:00Z",
    "menciona": [],
-   "id": 44
+   "id": 47
   },
   {
    "fuente": "Banco Central Europeo",
@@ -802,7 +840,7 @@
    "audio": null,
    "publicada": "2026-12-10T07:00:00Z",
    "menciona": [],
-   "id": 45
+   "id": 48
   },
   {
    "fuente": "Reserva Federal",
@@ -814,7 +852,7 @@
    "audio": null,
    "publicada": "2026-12-09T19:00:00Z",
    "menciona": [],
-   "id": 46
+   "id": 49
   },
   {
    "fuente": "Reserva Federal",
@@ -826,7 +864,7 @@
    "audio": null,
    "publicada": "2026-12-09T19:00:00Z",
    "menciona": [],
-   "id": 47
+   "id": 50
   },
   {
    "fuente": "Banco Central Europeo",
@@ -838,7 +876,7 @@
    "audio": null,
    "publicada": "2026-12-09T17:30:00Z",
    "menciona": [],
-   "id": 48
+   "id": 51
   },
   {
    "fuente": "Banxico",
@@ -850,7 +888,7 @@
    "audio": null,
    "publicada": "2026-12-02T18:00:00Z",
    "menciona": [],
-   "id": 49
+   "id": 52
   },
   {
    "fuente": "Banxico",
@@ -862,7 +900,7 @@
    "audio": null,
    "publicada": "2026-12-02T18:00:00Z",
    "menciona": [],
-   "id": 50
+   "id": 53
   },
   {
    "fuente": "Banxico",
@@ -874,7 +912,7 @@
    "audio": null,
    "publicada": "2026-11-26T18:00:00Z",
    "menciona": [],
-   "id": 51
+   "id": 54
   },
   {
    "fuente": "Reserva Federal",
@@ -886,7 +924,7 @@
    "audio": null,
    "publicada": "2026-11-24T19:00:00Z",
    "menciona": [],
-   "id": 52
+   "id": 55
   },
   {
    "fuente": "Banxico",
@@ -898,7 +936,7 @@
    "audio": null,
    "publicada": "2026-11-19T18:00:00Z",
    "menciona": [],
-   "id": 53
+   "id": 56
   },
   {
    "fuente": "Reserva Federal",
@@ -910,7 +948,7 @@
    "audio": null,
    "publicada": "2026-11-18T19:00:00Z",
    "menciona": [],
-   "id": 54
+   "id": 57
   }
  ]
 }
