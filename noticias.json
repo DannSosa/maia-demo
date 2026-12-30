@@ -54,37 +54,37 @@
    "nombre": "Banxico",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-29T20:49:44Z"
+   "exito": "2026-12-30T03:33:43Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
    "fallo": false,
-   "exito": "2026-12-29T20:49:44Z"
+   "exito": "2026-12-30T03:33:43Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-29T20:49:44Z"
+   "exito": "2026-12-30T03:33:43Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-29T20:49:44Z"
+   "exito": "2026-12-30T03:33:43Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-29T20:49:44Z"
+   "exito": "2026-12-30T03:33:43Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-29T20:49:44Z"
+   "exito": "2026-12-30T03:33:43Z"
   }
  ],
  "agenda": {
@@ -258,25 +258,39 @@
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
-   "titulo": "Wall Street abre mixto por restricción de semiconductores a China y repunte del crudo: ¿Cómo opera HOY?",
+   "titulo": "¿Cómo cierra Wall Street HOY?: Acciones de Alphabet caen tras hackeo a Google y robo de código",
    "resumen": "",
    "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/29/bmv-wall-street-hoy-29-de-diciembre-de-2026/",
    "audio": null,
-   "publicada": "2026-12-29T16:34:37Z",
-   "menciona": [],
+   "publicada": "2026-12-30T01:05:28Z",
+   "menciona": [
+    "GOOGL"
+   ],
    "id": 1
+  },
+  {
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 29-12-26 | Mercados negativos, bonos, Axtel y Micron",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-29-12-26--Mercados-negativos--bonos--Axtel-y-Micron-e3vc7ss",
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132570460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fd7c335ab-ac58-c109-5057-b58886db8ab1.mp3",
+   "publicada": "2026-12-29T23:13:58Z",
+   "menciona": [],
+   "id": 2
   },
   {
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
-   "titulo": "Peso mexicano se deprecia por tensión entre EU y Cuba: Cotiza en 19.91 unidades",
+   "titulo": "Peso ‘resiste’ y avanza frente al dólar pese a tensión entre EU y Cuba: Cierra en 19.89 unidades",
    "resumen": "",
    "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/29/peso-dolar-precio-hoy-29-de-diciembre-de-2026/",
    "audio": null,
-   "publicada": "2026-12-29T15:56:59Z",
+   "publicada": "2026-12-29T21:49:54Z",
    "menciona": [],
-   "id": 2
+   "id": 3
   },
   {
    "fuente": "GBM, podcast",
@@ -290,7 +304,7 @@
    "menciona": [
     "JNJ"
    ],
-   "id": 3
+   "id": 4
   },
   {
    "fuente": "Expansión",
@@ -302,7 +316,7 @@
    "audio": null,
    "publicada": "2026-12-29T00:16:21Z",
    "menciona": [],
-   "id": 4
+   "id": 5
   },
   {
    "fuente": "GBM, podcast",
@@ -314,7 +328,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132475616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fd17866d4-3d41-cebe-09dd-94116ba4f31e.mp3",
    "publicada": "2026-12-28T22:51:53Z",
    "menciona": [],
-   "id": 5
+   "id": 6
   },
   {
    "fuente": "El Financiero",
@@ -326,7 +340,7 @@
    "audio": null,
    "publicada": "2026-12-28T22:19:42Z",
    "menciona": [],
-   "id": 6
+   "id": 7
   },
   {
    "fuente": "El Financiero",
@@ -338,7 +352,7 @@
    "audio": null,
    "publicada": "2026-12-28T21:33:48Z",
    "menciona": [],
-   "id": 7
+   "id": 8
   },
   {
    "fuente": "Expansión",
@@ -350,7 +364,7 @@
    "audio": null,
    "publicada": "2026-12-28T15:30:46Z",
    "menciona": [],
-   "id": 8
+   "id": 9
   },
   {
    "fuente": "GBM, podcast",
@@ -362,7 +376,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132421247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F850be4a5-aedf-27ef-6b53-391735c404ef.mp3",
    "publicada": "2026-12-28T12:04:51Z",
    "menciona": [],
-   "id": 9
+   "id": 10
   },
   {
    "fuente": "El Financiero",
@@ -374,7 +388,7 @@
    "audio": null,
    "publicada": "2026-12-28T08:22:04Z",
    "menciona": [],
-   "id": 10
+   "id": 11
   },
   {
    "fuente": "GBM, podcast",
@@ -386,7 +400,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132158678/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F72552dea-d249-cbbe-18f4-280a58870c91.mp3",
    "publicada": "2026-12-24T21:11:49Z",
    "menciona": [],
-   "id": 11
+   "id": 12
   },
   {
    "fuente": "GBM, podcast",
@@ -398,7 +412,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132131571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Ff39d9a29-4d31-57a0-3d5d-82cf8b760972.mp3",
    "publicada": "2026-12-24T11:53:25Z",
    "menciona": [],
-   "id": 12
+   "id": 13
   },
   {
    "fuente": "Banco Central Europeo",
@@ -410,7 +424,7 @@
    "audio": null,
    "publicada": "2026-12-24T07:00:00Z",
    "menciona": [],
-   "id": 13
+   "id": 14
   },
   {
    "fuente": "GBM, podcast",
@@ -422,7 +436,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132099519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1a585c28-a0d1-055e-fff1-76c5d61111d9.mp3",
    "publicada": "2026-12-23T22:43:05Z",
    "menciona": [],
-   "id": 14
+   "id": 15
   },
   {
    "fuente": "Expansión",
@@ -436,7 +450,7 @@
    "menciona": [
     "KO"
    ],
-   "id": 15
+   "id": 16
   },
   {
    "fuente": "Expansión",
@@ -448,7 +462,7 @@
    "audio": null,
    "publicada": "2026-12-23T15:33:12Z",
    "menciona": [],
-   "id": 16
+   "id": 17
   },
   {
    "fuente": "GBM, podcast",
@@ -460,7 +474,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132061485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fd831fe92-72ef-a24e-de36-5a631d0072cc.mp3",
    "publicada": "2026-12-23T12:17:15Z",
    "menciona": [],
-   "id": 17
+   "id": 18
   },
   {
    "fuente": "Expansión",
@@ -472,7 +486,7 @@
    "audio": null,
    "publicada": "2026-12-22T23:54:57Z",
    "menciona": [],
-   "id": 18
+   "id": 19
   },
   {
    "fuente": "GBM, podcast",
@@ -484,7 +498,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132025207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fcd31cecf-35d5-1cfc-6ec3-f1928c92fab2.mp3",
    "publicada": "2026-12-22T22:55:30Z",
    "menciona": [],
-   "id": 19
+   "id": 20
   },
   {
    "fuente": "Expansión",
@@ -496,7 +510,7 @@
    "audio": null,
    "publicada": "2026-12-22T22:20:22Z",
    "menciona": [],
-   "id": 20
+   "id": 21
   },
   {
    "fuente": "Expansión",
@@ -508,7 +522,7 @@
    "audio": null,
    "publicada": "2026-12-22T17:38:56Z",
    "menciona": [],
-   "id": 21
+   "id": 22
   },
   {
    "fuente": "GBM, podcast",
@@ -520,7 +534,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/131985895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8c7195e8-31c3-175d-aac1-488492a77f2a.mp3",
    "publicada": "2026-12-22T12:19:52Z",
    "menciona": [],
-   "id": 22
+   "id": 23
   },
   {
    "fuente": "GBM, podcast",
@@ -534,7 +548,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 23
+   "id": 24
   },
   {
    "fuente": "Expansión",
@@ -546,7 +560,7 @@
    "audio": null,
    "publicada": "2026-12-21T22:29:54Z",
    "menciona": [],
-   "id": 24
+   "id": 25
   },
   {
    "fuente": "Banxico",
@@ -558,7 +572,7 @@
    "audio": null,
    "publicada": "2026-12-21T18:00:00Z",
    "menciona": [],
-   "id": 25
+   "id": 26
   },
   {
    "fuente": "Expansión",
@@ -570,7 +584,7 @@
    "audio": null,
    "publicada": "2026-12-21T16:19:23Z",
    "menciona": [],
-   "id": 26
+   "id": 27
   },
   {
    "fuente": "Expansión",
@@ -582,7 +596,7 @@
    "audio": null,
    "publicada": "2026-12-21T15:14:04Z",
    "menciona": [],
-   "id": 27
+   "id": 28
   },
   {
    "fuente": "GBM, podcast",
@@ -596,7 +610,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 28
+   "id": 29
   },
   {
    "fuente": "Banco Central Europeo",
@@ -608,7 +622,7 @@
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
    "menciona": [],
-   "id": 29
+   "id": 30
   },
   {
    "fuente": "Banco Central Europeo",
@@ -620,7 +634,7 @@
    "audio": null,
    "publicada": "2026-12-21T11:00:00Z",
    "menciona": [],
-   "id": 30
+   "id": 31
   },
   {
    "fuente": "Banco Central Europeo",
@@ -632,7 +646,7 @@
    "audio": null,
    "publicada": "2026-12-21T00:00:00Z",
    "menciona": [],
-   "id": 31
+   "id": 32
   },
   {
    "fuente": "Expansión",
@@ -644,7 +658,7 @@
    "audio": null,
    "publicada": "2026-12-18T23:31:16Z",
    "menciona": [],
-   "id": 32
+   "id": 33
   },
   {
    "fuente": "Expansión",
@@ -656,7 +670,7 @@
    "audio": null,
    "publicada": "2026-12-18T20:22:24Z",
    "menciona": [],
-   "id": 33
+   "id": 34
   },
   {
    "fuente": "Banxico",
@@ -668,7 +682,7 @@
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
    "menciona": [],
-   "id": 34
+   "id": 35
   },
   {
    "fuente": "Banxico",
@@ -680,7 +694,7 @@
    "audio": null,
    "publicada": "2026-12-18T18:00:00Z",
    "menciona": [],
-   "id": 35
+   "id": 36
   },
   {
    "fuente": "Banco Central Europeo",
@@ -692,20 +706,6 @@
    "audio": null,
    "publicada": "2026-12-18T14:00:00Z",
    "menciona": [],
-   "id": 36
-  },
-  {
-   "fuente": "GBM, podcast",
-   "nivel": 3,
-   "tipo": "apertura",
-   "titulo": "THE MORNING 18-12-26 | Japón eleva su tasa a máximos desde 1995; Micron decepciona con sus previsiones; Nike registra caída histórica en China",
-   "resumen": "",
-   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-MORNING-18-12-26--Japn-eleva-su-tasa-a-mximos-desde-1995-Micron-decepciona-con-sus-previsiones-Nike-registra-cada-histrica-en-China-e3uh53h",
-   "audio": "https://anchor.fm/s/faa11cec/podcast/play/131682865/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Ff4197cdd-508e-4ca1-f0ff-3bfd639b8305.mp3",
-   "publicada": "2026-12-18T11:58:29Z",
-   "menciona": [
-    "NKE"
-   ],
    "id": 37
   },
   {
