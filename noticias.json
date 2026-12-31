@@ -54,37 +54,37 @@
    "nombre": "Banxico",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-30T20:18:00Z"
+   "exito": "2026-12-31T03:43:36Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
    "fallo": false,
-   "exito": "2026-12-30T20:18:00Z"
+   "exito": "2026-12-31T03:43:36Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-30T20:18:00Z"
+   "exito": "2026-12-31T03:43:36Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-30T20:18:00Z"
+   "exito": "2026-12-31T03:43:36Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-30T20:18:00Z"
+   "exito": "2026-12-31T03:43:36Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-30T20:18:00Z"
+   "exito": "2026-12-31T03:43:36Z"
   }
  ],
  "agenda": {
@@ -255,6 +255,30 @@
  },
  "notas": [
   {
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Wall Street cierra en negativo, tras las minutas de la Fed de diciembre",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/30/bmv-wall-street-hoy-30-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-31T01:37:07Z",
+   "menciona": [],
+   "id": 1
+  },
+  {
+   "fuente": "El Financiero",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "Dólar ‘descalabra’ al peso y supera las 20 unidades: ¿En cuánto cerró el tipo de cambio HOY?",
+   "resumen": "",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/30/peso-dolar-precio-hoy-30-de-diciembre-de-2026/",
+   "audio": null,
+   "publicada": "2026-12-30T21:17:44Z",
+   "menciona": [],
+   "id": 2
+  },
+  {
    "fuente": "Reserva Federal",
    "nivel": 1,
    "tipo": "nota",
@@ -263,32 +287,6 @@
    "enlace": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "audio": null,
    "publicada": "2026-12-30T19:00:00Z",
-   "menciona": [],
-   "id": 1
-  },
-  {
-   "fuente": "El Financiero",
-   "nivel": 2,
-   "tipo": "nota",
-   "titulo": "Wall Street inicia ‘temeroso’ por el robo de código de Gemini a Google: ¿Cuánto caen HOY sus acciones?",
-   "resumen": "",
-   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/30/bmv-wall-street-hoy-30-de-diciembre-de-2026/",
-   "audio": null,
-   "publicada": "2026-12-30T16:55:31Z",
-   "menciona": [
-    "GOOGL"
-   ],
-   "id": 2
-  },
-  {
-   "fuente": "El Financiero",
-   "nivel": 2,
-   "tipo": "nota",
-   "titulo": "Dólar ‘rasguña’ las 20 unidades por repunte del petróleo y tensión en la Fed: ¿Cuánto cae el peso HOY?",
-   "resumen": "",
-   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/30/peso-dolar-precio-hoy-30-de-diciembre-de-2026/",
-   "audio": null,
-   "publicada": "2026-12-30T15:43:15Z",
    "menciona": [],
    "id": 3
   },
