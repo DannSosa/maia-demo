@@ -22,7 +22,7 @@
    "unidad": "pct",
    "termino": "tasa_objetivo",
    "valor": 6.25,
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
   },
   {
    "clave": "tiie28",
@@ -45,8 +45,8 @@
    "nombre": "UDI",
    "unidad": "pesos",
    "termino": "udi",
-   "valor": 9.023079,
-   "fecha": "2026-12-31"
+   "valor": 9.028803,
+   "fecha": "2027-01-01"
   }
  ],
  "fuentes": [
@@ -54,37 +54,37 @@
    "nombre": "Banxico",
    "nivel": 1,
    "fallo": false,
-   "exito": "2027-01-01T03:50:53Z"
+   "exito": "2027-01-01T20:54:22Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
    "fallo": false,
-   "exito": "2027-01-01T03:50:53Z"
+   "exito": "2027-01-01T20:54:22Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
    "fallo": false,
-   "exito": "2027-01-01T03:50:53Z"
+   "exito": "2027-01-01T20:54:22Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
    "fallo": false,
-   "exito": "2027-01-01T03:50:53Z"
+   "exito": "2027-01-01T20:54:22Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
    "fallo": false,
-   "exito": "2027-01-01T03:50:53Z"
+   "exito": "2027-01-01T20:54:22Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
    "fallo": false,
-   "exito": "2027-01-01T03:50:53Z"
+   "exito": "2027-01-01T20:54:22Z"
   }
  ],
  "agenda": {
