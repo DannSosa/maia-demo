@@ -54,37 +54,37 @@
    "nombre": "Banxico",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-31T20:35:24Z"
+   "exito": "2027-01-01T03:50:53Z"
   },
   {
    "nombre": "GBM, podcast",
    "nivel": 3,
    "fallo": false,
-   "exito": "2026-12-31T20:35:24Z"
+   "exito": "2027-01-01T03:50:53Z"
   },
   {
    "nombre": "Reserva Federal",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-31T20:35:24Z"
+   "exito": "2027-01-01T03:50:53Z"
   },
   {
    "nombre": "Banco Central Europeo",
    "nivel": 1,
    "fallo": false,
-   "exito": "2026-12-31T20:35:24Z"
+   "exito": "2027-01-01T03:50:53Z"
   },
   {
    "nombre": "Expansión",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-31T20:35:24Z"
+   "exito": "2027-01-01T03:50:53Z"
   },
   {
    "nombre": "El Financiero",
    "nivel": 2,
    "fallo": false,
-   "exito": "2026-12-31T20:35:24Z"
+   "exito": "2027-01-01T03:50:53Z"
   }
  ],
  "agenda": {
@@ -258,25 +258,49 @@
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
-   "titulo": "Peso despide el año por encima de las 20 unidades: ¿En cuánto se vende el dólar HOY 31 de diciembre?",
+   "titulo": "Bolsa Mexicana gana terreno frente a Wall Street: Así cerraron los mercados este 2026",
    "resumen": "",
-   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/31/peso-dolar-precio-hoy-31-de-diciembre-de-2026/",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/31/bmv-wall-street-hoy-31-de-diciembre-de-2026/",
    "audio": null,
-   "publicada": "2026-12-31T20:03:17Z",
+   "publicada": "2026-12-31T22:50:03Z",
    "menciona": [],
    "id": 1
+  },
+  {
+   "fuente": "GBM, podcast",
+   "nivel": 3,
+   "tipo": "cierre",
+   "titulo": "THE RECAP 31-12-26 | Wall Street cierra a la baja; cobre y petróleo repuntan; Anthropic cae tras acuerdo con SpaceX",
+   "resumen": "",
+   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-31-12-26--Wall-Street-cierra-a-la-baja-cobre-y-petrleo-repuntan-Anthropic-cae-tras-acuerdo-con-SpaceX-e3vhfns",
+   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132742332/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441212389-44100-2-f84598230c513.m4a",
+   "publicada": "2026-12-31T22:44:37Z",
+   "menciona": [],
+   "id": 2
+  },
+  {
+   "fuente": "Expansión",
+   "nivel": 2,
+   "tipo": "nota",
+   "titulo": "El peso mexicano cerró 2026 con su mayor depreciación frente al dólar desde 2024",
+   "resumen": "",
+   "enlace": "https://expansion.mx/mercados/2026/12/31/peso-mexicano-cerro-2026-mayor-derpeciacion-desde-2024",
+   "audio": null,
+   "publicada": "2026-12-31T22:24:16Z",
+   "menciona": [],
+   "id": 3
   },
   {
    "fuente": "El Financiero",
    "nivel": 2,
    "tipo": "nota",
-   "titulo": "‘Golpea’ a Wall Street tensión en Medio Oriente y la Fed: ¿Cuánto caen las acciones HOY 31 de diciembre?",
+   "titulo": "El dólar se fortalece y el peso retrocede: Así cierra el tipo de cambio este 2026",
    "resumen": "",
-   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/31/bmv-wall-street-hoy-31-de-diciembre-de-2026/",
+   "enlace": "https://www.elfinanciero.com.mx/mercados/2026/12/31/peso-dolar-precio-hoy-31-de-diciembre-de-2026/",
    "audio": null,
-   "publicada": "2026-12-31T18:02:03Z",
+   "publicada": "2026-12-31T21:22:03Z",
    "menciona": [],
-   "id": 2
+   "id": 4
   },
   {
    "fuente": "GBM, podcast",
@@ -288,7 +312,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132705391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441161777-44100-2-0f00f385c2c9c8.m4a",
    "publicada": "2026-12-31T12:01:55Z",
    "menciona": [],
-   "id": 3
+   "id": 5
   },
   {
    "fuente": "El Financiero",
@@ -300,7 +324,7 @@
    "audio": null,
    "publicada": "2026-12-31T01:37:07Z",
    "menciona": [],
-   "id": 4
+   "id": 6
   },
   {
    "fuente": "GBM, podcast",
@@ -312,7 +336,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132665037/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F4bd895ed-cf1a-67ca-a0dc-be4e76db02b0.mp3",
    "publicada": "2026-12-30T23:18:50Z",
    "menciona": [],
-   "id": 5
+   "id": 7
   },
   {
    "fuente": "El Financiero",
@@ -324,7 +348,7 @@
    "audio": null,
    "publicada": "2026-12-30T21:17:44Z",
    "menciona": [],
-   "id": 6
+   "id": 8
   },
   {
    "fuente": "Reserva Federal",
@@ -336,7 +360,7 @@
    "audio": null,
    "publicada": "2026-12-30T19:00:00Z",
    "menciona": [],
-   "id": 7
+   "id": 9
   },
   {
    "fuente": "Expansión",
@@ -350,7 +374,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 8
+   "id": 10
   },
   {
    "fuente": "GBM, podcast",
@@ -364,7 +388,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 9
+   "id": 11
   },
   {
    "fuente": "El Financiero",
@@ -378,7 +402,7 @@
    "menciona": [
     "GOOGL"
    ],
-   "id": 10
+   "id": 12
   },
   {
    "fuente": "GBM, podcast",
@@ -390,7 +414,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132570460/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fd7c335ab-ac58-c109-5057-b58886db8ab1.mp3",
    "publicada": "2026-12-29T23:13:58Z",
    "menciona": [],
-   "id": 11
+   "id": 13
   },
   {
    "fuente": "Expansión",
@@ -402,7 +426,7 @@
    "audio": null,
    "publicada": "2026-12-29T21:50:25Z",
    "menciona": [],
-   "id": 12
+   "id": 14
   },
   {
    "fuente": "El Financiero",
@@ -414,7 +438,7 @@
    "audio": null,
    "publicada": "2026-12-29T21:49:54Z",
    "menciona": [],
-   "id": 13
+   "id": 15
   },
   {
    "fuente": "GBM, podcast",
@@ -428,7 +452,7 @@
    "menciona": [
     "JNJ"
    ],
-   "id": 14
+   "id": 16
   },
   {
    "fuente": "Expansión",
@@ -440,7 +464,7 @@
    "audio": null,
    "publicada": "2026-12-29T00:16:21Z",
    "menciona": [],
-   "id": 15
+   "id": 17
   },
   {
    "fuente": "GBM, podcast",
@@ -452,7 +476,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132475616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fd17866d4-3d41-cebe-09dd-94116ba4f31e.mp3",
    "publicada": "2026-12-28T22:51:53Z",
    "menciona": [],
-   "id": 16
+   "id": 18
   },
   {
    "fuente": "El Financiero",
@@ -464,7 +488,7 @@
    "audio": null,
    "publicada": "2026-12-28T22:19:42Z",
    "menciona": [],
-   "id": 17
+   "id": 19
   },
   {
    "fuente": "El Financiero",
@@ -476,7 +500,7 @@
    "audio": null,
    "publicada": "2026-12-28T21:33:48Z",
    "menciona": [],
-   "id": 18
+   "id": 20
   },
   {
    "fuente": "Expansión",
@@ -488,7 +512,7 @@
    "audio": null,
    "publicada": "2026-12-28T15:30:46Z",
    "menciona": [],
-   "id": 19
+   "id": 21
   },
   {
    "fuente": "GBM, podcast",
@@ -500,7 +524,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132421247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F850be4a5-aedf-27ef-6b53-391735c404ef.mp3",
    "publicada": "2026-12-28T12:04:51Z",
    "menciona": [],
-   "id": 20
+   "id": 22
   },
   {
    "fuente": "El Financiero",
@@ -512,7 +536,7 @@
    "audio": null,
    "publicada": "2026-12-28T08:22:04Z",
    "menciona": [],
-   "id": 21
+   "id": 23
   },
   {
    "fuente": "GBM, podcast",
@@ -524,7 +548,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132158678/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F72552dea-d249-cbbe-18f4-280a58870c91.mp3",
    "publicada": "2026-12-24T21:11:49Z",
    "menciona": [],
-   "id": 22
+   "id": 24
   },
   {
    "fuente": "GBM, podcast",
@@ -536,7 +560,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132131571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Ff39d9a29-4d31-57a0-3d5d-82cf8b760972.mp3",
    "publicada": "2026-12-24T11:53:25Z",
    "menciona": [],
-   "id": 23
+   "id": 25
   },
   {
    "fuente": "Banco Central Europeo",
@@ -548,7 +572,7 @@
    "audio": null,
    "publicada": "2026-12-24T07:00:00Z",
    "menciona": [],
-   "id": 24
+   "id": 26
   },
   {
    "fuente": "GBM, podcast",
@@ -560,7 +584,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132099519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F1a585c28-a0d1-055e-fff1-76c5d61111d9.mp3",
    "publicada": "2026-12-23T22:43:05Z",
    "menciona": [],
-   "id": 25
+   "id": 27
   },
   {
    "fuente": "Expansión",
@@ -574,7 +598,7 @@
    "menciona": [
     "KO"
    ],
-   "id": 26
+   "id": 28
   },
   {
    "fuente": "Expansión",
@@ -586,7 +610,7 @@
    "audio": null,
    "publicada": "2026-12-23T15:33:12Z",
    "menciona": [],
-   "id": 27
+   "id": 29
   },
   {
    "fuente": "GBM, podcast",
@@ -598,7 +622,7 @@
    "audio": "https://anchor.fm/s/faa11cec/podcast/play/132061485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fd831fe92-72ef-a24e-de36-5a631d0072cc.mp3",
    "publicada": "2026-12-23T12:17:15Z",
    "menciona": [],
-   "id": 28
+   "id": 30
   },
   {
    "fuente": "Expansión",
@@ -610,19 +634,7 @@
    "audio": null,
    "publicada": "2026-12-22T23:54:57Z",
    "menciona": [],
-   "id": 29
-  },
-  {
-   "fuente": "GBM, podcast",
-   "nivel": 3,
-   "tipo": "cierre",
-   "titulo": "THE RECAP 22-12-26 | Mercados mixtos, chips, Nvidia y Volaris",
-   "resumen": "",
-   "enlace": "https://podcasters.spotify.com/pod/show/gbm4/episodes/THE-RECAP-22-12-26--Mercados-mixtos--chips--Nvidia-y-Volaris-e3urjdn",
-   "audio": "https://anchor.fm/s/faa11cec/podcast/play/132025207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fcd31cecf-35d5-1cfc-6ec3-f1928c92fab2.mp3",
-   "publicada": "2026-12-22T22:55:30Z",
-   "menciona": [],
-   "id": 30
+   "id": 31
   },
   {
    "fuente": "Expansión",
@@ -634,7 +646,7 @@
    "audio": null,
    "publicada": "2026-12-22T22:20:22Z",
    "menciona": [],
-   "id": 31
+   "id": 32
   },
   {
    "fuente": "Expansión",
@@ -646,7 +658,7 @@
    "audio": null,
    "publicada": "2026-12-22T17:38:56Z",
    "menciona": [],
-   "id": 32
+   "id": 33
   },
   {
    "fuente": "Expansión",
@@ -658,7 +670,7 @@
    "audio": null,
    "publicada": "2026-12-21T22:29:54Z",
    "menciona": [],
-   "id": 33
+   "id": 34
   },
   {
    "fuente": "Banxico",
@@ -670,7 +682,7 @@
    "audio": null,
    "publicada": "2026-12-21T18:00:00Z",
    "menciona": [],
-   "id": 34
+   "id": 35
   },
   {
    "fuente": "Expansión",
@@ -681,18 +693,6 @@
    "enlace": "https://expansion.mx/mercados/2026/12/21/mexico-invierte-mas-acciones-activos-fondos-renta-variable",
    "audio": null,
    "publicada": "2026-12-21T16:19:23Z",
-   "menciona": [],
-   "id": 35
-  },
-  {
-   "fuente": "Expansión",
-   "nivel": 2,
-   "tipo": "nota",
-   "titulo": "Tipo de cambio abre por debajo de los 20 pesos ante debilidad del dólar",
-   "resumen": "",
-   "enlace": "https://expansion.mx/economia/2026/12/21/tipo-de-cambio-abre-por-debajo-de-los-20-pesos-ante-debilidad-del-dolar",
-   "audio": null,
-   "publicada": "2026-12-21T15:14:04Z",
    "menciona": [],
    "id": 36
   },
